@@ -16,6 +16,14 @@
   var ICON_CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   var ICON_ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
   var ICON_CLOSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  var ICON_DOWNLOAD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>';
+  var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>';
+
+  function dlIcon(name) {
+    if (name === 'play') return ICON_PLAY;
+    if (name === 'link') return ICON_ARROW;
+    return ICON_DOWNLOAD;
+  }
 
   function esc(value) {
     return String(value)
@@ -60,6 +68,17 @@
     return html;
   }
 
+  function cardActionHTML(project) {
+    var first = project.downloads && project.downloads[0];
+    if (!first) return '<span class="card-more">Детальніше</span>';
+    return (
+      '<a class="card-dl" href="' + esc(first.href) + '" target="_blank" rel="noopener"' +
+        ' aria-label="' + esc(first.label + ' — ' + project.title) + '">' +
+        dlIcon(first.icon) + '<span>' + esc(first.short || first.label) + '</span>' +
+      '</a>'
+    );
+  }
+
   function cardHTML(project, index) {
     return (
       '<article class="card" role="button" tabindex="0" data-id="' + esc(project.id) + '"' +
@@ -76,7 +95,7 @@
           '<div class="chips">' + techChipsHTML(project.tech, 4) + '</div>' +
           '<div class="card-foot">' +
             '<span class="status" data-tone="' + esc(project.status.tone) + '"><i class="status-dot" aria-hidden="true"></i>' + esc(project.status.label) + '</span>' +
-            '<span class="card-more">Детальніше</span>' +
+            cardActionHTML(project) +
           '</div>' +
         '</div>' +
       '</article>'
@@ -100,8 +119,12 @@
     });
     grid.innerHTML = list.map(cardHTML).join('');
     grid.querySelectorAll('.card').forEach(function (card) {
-      card.addEventListener('click', function () { openModal(card.getAttribute('data-id')); });
+      card.addEventListener('click', function (event) {
+        if (event.target.closest('a')) return;
+        openModal(card.getAttribute('data-id'));
+      });
       card.addEventListener('keydown', function (event) {
+        if (event.target.closest('a')) return;
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
           openModal(card.getAttribute('data-id'));
@@ -178,6 +201,20 @@
     document.getElementById('modalTitle').textContent = project.title;
     document.getElementById('modalTagline').textContent = project.tagline;
     document.getElementById('modalDesc').textContent = project.description;
+
+    var downloadsEl = document.getElementById('modalDownloads');
+    var downloads = project.downloads || [];
+    downloadsEl.hidden = !downloads.length;
+    downloadsEl.innerHTML = downloads.map(function (item, index) {
+      return (
+        '<div class="modal-dl-item">' +
+          '<a class="btn ' + (index === 0 ? 'btn-primary' : 'btn-ghost') + '" href="' + esc(item.href) + '" target="_blank" rel="noopener">' +
+            dlIcon(item.icon) + esc(item.label) +
+          '</a>' +
+          (item.note ? '<span class="modal-dl-note">' + esc(item.note) + '</span>' : '') +
+        '</div>'
+      );
+    }).join('');
 
     document.getElementById('modalFeatures').innerHTML = project.features.map(function (feature) {
       return '<li>' + ICON_CHECK + '<span>' + esc(feature) + '</span></li>';

@@ -1,3 +1,5 @@
+var PORTFOLIO_RELEASE = 'https://github.com/konvi28/portfolio/releases/download/v1/';
+
 window.PORTFOLIO = {
   categories: [
     { id: 'all', label: 'Усі' },
@@ -17,6 +19,10 @@ window.PORTFOLIO = {
       cover: { type: 'image', src: 'assets/img/miyrozklad/01-tablo-temna.png', pos: 'top' },
       status: { label: 'У Google Play', tone: 'live' },
       meta: { platform: 'Android, Android TV', status: 'У Google Play', version: '1.0.34', year: '2026' },
+      downloads: [
+        { icon: 'play', label: 'Завантажити з Google Play', short: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.liceum28.bellboard', note: 'Безкоштовно · Android, Android TV' },
+        { icon: 'download', label: 'APK 1.0.34', short: 'APK', href: PORTFOLIO_RELEASE + 'MiyRozklad-plus-1.0.34.apk', note: 'APK-файл · 64.7 МБ' }
+      ],
       description: 'Flutter-застосунок для телефонів, планшетів і Android TV: великий годинник, поточний урок із таймером, розклад дзвінків і власний розклад учителя. Наприкінці уроку подає сигнал, має п\'ять тем оформлення та підходить будь-якій школі.',
       features: [
         'Табло з годинником і поточним уроком',
@@ -45,6 +51,9 @@ window.PORTFOLIO = {
       cover: { type: 'image', src: 'assets/img/classkombain/bg.jpg', pos: 'center' },
       status: { label: 'Актуальна версія 3.73', tone: 'active' },
       meta: { platform: 'Windows, Windows Server RDS', status: 'Активна розробка', version: '3.73', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 3.73', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'ClassKombain-Setup-3.73.exe', note: 'Інсталятор · Windows · 27.3 МБ' }
+      ],
       description: 'Windows-застосунок для вчителя та тихий агент для учнівських станцій. Транслює екран учителя на всі ПК, запускає програми, проводить тести й дуелі, надсилає повідомлення, блокує ігрові сайти та завершує сеанси. Працює на сервері з термінальними станціями vCloudPoint і на звичайних ПК.',
       features: [
         'Трансляція екрана вчителя на учнівські станції',
@@ -74,6 +83,9 @@ window.PORTFOLIO = {
       },
       status: { label: 'Версія 3.7.5', tone: 'done' },
       meta: { platform: 'Windows (Electron)', status: 'Готовий до роботи', version: '3.7.5', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 3.7.5', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'Materyk-Setup-3.7.5.exe', note: 'Інсталятор · Windows · 113.3 МБ' }
+      ],
       description: 'Настільна Electron-програма для навчальних матеріалів: теми за класами, пошук, ZIP-архіви, автоматичний розбір архівів із теки «Вхідні», планування тем із календарного плану, домашнє завдання з розкладу та синхронізація через WebDAV (Koofr). Колега може підключитися по ключу.',
       features: [
         'Бібліотека тем для 2–11 класів із пошуком і фільтром',
@@ -96,6 +108,9 @@ window.PORTFOLIO = {
       cover: { type: 'image', src: 'assets/img/pcstatus/weather.jpg', pos: 'center' },
       status: { label: 'Версія 1.10', tone: 'done' },
       meta: { platform: 'Android-кіоск + Python-сервер', status: 'Працює щодня', version: '1.10', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 1.10', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'PC-Status-1.10.zip', note: 'ZIP · сервер для ПК + APK · 44 КБ' }
+      ],
       description: 'Дві частини: Python-сервер на ПК збирає CPU, RAM, GPU, диски, мережу, процеси й погоду, а Android-лаунчер перетворює телефон на кіоск-панель, яка вмикається сама після перезавантаження. З телефона можна дивитися MJPEG-трансляцію екрана або окремого вікна ПК і керувати ним дотиками.',
       features: [
         'Дашборд у реальному часі: CPU, RAM, GPU, диски, мережа',
@@ -131,6 +146,9 @@ window.PORTFOLIO = {
       },
       status: { label: 'Версія 1.0.12', tone: 'active' },
       meta: { platform: 'Android, Wear OS', status: 'Активна розробка', version: '1.0.12', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 1.0.12', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'HaracterusRun-1.0.12.apk', note: 'APK · Android, Wear OS · 53.4 МБ' }
+      ],
       description: 'Flutter-додаток для бігунів: будує кільцевий маршрут заданої довжини через OpenRouteService у чотирьох режимах: «Початківець», «Магістр», «На характері» та «Прогулянка». Веде GPS-трекінг, озвучує повороти українською, дублює підказки на Wear OS, рахує темп, набір висоти, пульс і калорії.',
       features: [
         'Кільцеві маршрути чотирьох режимів складності',
@@ -160,6 +178,9 @@ window.PORTFOLIO = {
       },
       status: { label: 'Версія 1.4.0', tone: 'done' },
       meta: { platform: 'Windows 10/11 (64-біт)', status: 'Готовий до роботи', version: '1.4.0', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 1.4.0', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'ScreenTextOCR-1.4.0.zip', note: 'ZIP · Windows 10/11 · 29.5 МБ' }
+      ],
       description: 'Утиліта для Windows 10/11: натискаєте Ctrl+Alt+S, виділяєте область екрана й отримуєте редагований текст. Працює без інтернету, має два рушії (PaddleOCR PP-OCRv5 і Tesseract), розпізнає українську й англійську та зберігає результат у Word (.docx) або текст.',
       features: [
         'Скріншот області гарячою клавішею Ctrl+Alt+S',
@@ -191,6 +212,9 @@ window.PORTFOLIO = {
       },
       status: { label: 'Працює в ліцеї', tone: 'live' },
       meta: { platform: 'Raspberry Pi Pico W', status: 'Працює в Обарівському ліцеї', version: 'Pico251026', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити прошивку', short: 'Прошивка', href: PORTFOLIO_RELEASE + 'Pico251026.zip', note: 'ZIP · MicroPython · 44 КБ' }
+      ],
       description: 'MicroPython-прошивка для Pico W, яка керує справжнім шкільним дзвоником: графік уроків, OLED-дисплей, годинник DS3231, програвач DFPlayer, дзвінки з SIM800L, перевірка повітряної тривоги, власна вебпанель і синхронізація з Firebase.',
       features: [
         'Дзвінки за тижневим розкладом',
@@ -220,6 +244,9 @@ window.PORTFOLIO = {
       },
       status: { label: 'Версія 1.0.0', tone: 'done' },
       meta: { platform: 'Windows', status: 'Готовий до роботи', version: '1.0.0', year: '2026' },
+      downloads: [
+        { icon: 'download', label: 'Завантажити 1.0.0', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'G2410-Care-1.0.0.exe', note: 'EXE · Windows · 20.5 МБ' }
+      ],
       description: 'Утиліта для Windows: знаходить принтер Canon G-серії, показує його стан і виконує чистку дюз, глибоку чистку та прокачку чорнил через офіційний Canon IJ Printer Assistant Tool. Веде журнал операцій і показує результат діагностики.',
       features: [
         'Пошук принтерів Canon і вибір пристрою',
@@ -241,6 +268,9 @@ window.PORTFOLIO = {
       cover: { type: 'image', src: 'assets/img/pravmir/preview.png', pos: 'top' },
       status: { label: 'Живий сайт', tone: 'live' },
       meta: { platform: 'Веб · Simpla CMS', status: 'Живий сайт', version: 'Тема PravMir', year: '2026' },
+      downloads: [
+        { icon: 'link', label: 'Відкрити сайт', short: 'Сайт', href: 'https://pravmir.com.ua/', note: 'pravmir.com.ua' }
+      ],
       description: 'Нова тема для інтернет-магазину на Simpla CMS: сучасний адаптивний дизайн у синьо-золотих барвах, швидке завантаження, сторінка «Обране» на localStorage, згортання SEO-текстів, церковний календар і покращена адмінка українською.',
       features: [
         'Адаптивна Bootstrap-тема для Simpla CMS',
