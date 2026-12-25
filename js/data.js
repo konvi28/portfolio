@@ -49,7 +49,7 @@ window.PORTFOLIO = {
       badge: 'Windows',
       categories: ['windows'],
       accent: '#38bdf8',
-      cover: { type: 'image', src: 'assets/img/classkombain/bg.jpg', pos: 'center' },
+      cover: { type: 'image', src: 'assets/img/classkombain/01-transliacia.png', pos: 'top' },
       status: { label: 'Актуальна версія 3.73', tone: 'active' },
       meta: { platform: 'Windows, Windows Server RDS', status: 'Активна розробка', version: '3.73', year: '2026' },
       downloads: [
@@ -65,7 +65,9 @@ window.PORTFOLIO = {
         'Приховувані вкладки й інсталятор з оновленням'
       ],
       tech: ['Python', 'PySide6', 'Windows', 'RDS'],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/classkombain/01-transliacia.png', caption: 'Трансляція: налаштування екрана й якості' }
+      ]
     },
     {
       id: 'materyk',
@@ -74,14 +76,7 @@ window.PORTFOLIO = {
       badge: 'Windows · Electron',
       categories: ['windows'],
       accent: '#818cf8',
-      cover: {
-        type: 'art',
-        icon: 'assets/img/materyk/icon.png',
-        ghost: 'МАТЕРИК',
-        g1: '#4f46e5',
-        g2: '#0ea5e9',
-        glow: '#818cf8'
-      },
+      cover: { type: 'image', src: 'assets/img/materyk/01-materialy.png', pos: 'top' },
       status: { label: 'Версія 3.7.5', tone: 'done' },
       meta: { platform: 'Windows (Electron)', status: 'Готовий до роботи', version: '3.7.5', year: '2026' },
       downloads: [
@@ -97,7 +92,13 @@ window.PORTFOLIO = {
         'Синхронізація WebDAV і вхід для колег по ключу'
       ],
       tech: ['Electron', 'Node.js', 'WebDAV', 'JavaScript'],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/materyk/01-materialy.png', caption: 'Матеріали: теми за класами' },
+        { src: 'assets/img/materyk/02-tema.png', caption: 'Тема: файли, коментарі та посилання' },
+        { src: 'assets/img/materyk/03-pidhotovka.png', caption: 'Підготовка до уроку за календарем' },
+        { src: 'assets/img/materyk/04-rozklad.png', caption: 'Розклад: уроки й матеріали на день' },
+        { src: 'assets/img/materyk/05-redaktor.png', caption: 'Редактор тем' }
+      ]
     },
     {
       id: 'pcstatus',
@@ -137,14 +138,7 @@ window.PORTFOLIO = {
       badge: 'Android',
       categories: ['android'],
       accent: '#60a5fa',
-      cover: {
-        type: 'art',
-        icon: 'assets/img/haracterusrun/icon.png',
-        ghost: 'RUN',
-        g1: '#2563eb',
-        g2: '#7c3aed',
-        glow: '#60a5fa'
-      },
+      cover: { type: 'image', src: 'assets/img/haracterusrun/01-holovnyi.jpg', pos: 'top' },
       status: { label: 'Версія 1.0.14', tone: 'active' },
       meta: { platform: 'Android, Wear OS', status: 'Активна розробка', version: '1.0.14', year: '2026' },
       downloads: [
@@ -160,7 +154,11 @@ window.PORTFOLIO = {
         'Історія пробіжок і підсумок із темпом і висотою'
       ],
       tech: ['Flutter', 'Dart', 'OpenRouteService', 'GPS', 'Wear OS'],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/haracterusrun/01-holovnyi.jpg', caption: 'Головний екран: режим і дистанція' },
+        { src: 'assets/img/haracterusrun/02-marshrut.jpg', caption: 'Маршрут «Магістр»: 4,71 км, 114 м підйому' },
+        { src: 'assets/img/haracterusrun/03-bih.jpg', caption: 'Пробіжка: таймер, дистанція і темп' }
+      ]
     },
     {
       id: 'screenocr',
@@ -169,14 +167,7 @@ window.PORTFOLIO = {
       badge: 'Windows',
       categories: ['windows'],
       accent: '#fb923c',
-      cover: {
-        type: 'art',
-        icon: 'assets/img/screenocr/icon.png',
-        ghost: 'OCR',
-        g1: '#ea580c',
-        g2: '#1e3a8a',
-        glow: '#fb923c'
-      },
+      cover: { type: 'image', src: 'assets/img/screenocr/01-rozpiznavannia.png', pos: 'top' },
       status: { label: 'Версія 1.4.0', tone: 'done' },
       meta: { platform: 'Windows 10/11 (64-біт)', status: 'Готовий до роботи', version: '1.4.0', year: '2026' },
       downloads: [
@@ -193,7 +184,7 @@ window.PORTFOLIO = {
       ],
       tech: ['C#', '.NET', 'PaddleOCR', 'Tesseract'],
       gallery: [
-        { src: 'assets/img/screenocr/sample.png', caption: 'Приклад розпізнавання українського тексту' }
+        { src: 'assets/img/screenocr/01-rozpiznavannia.png', caption: 'Розпізнаний текст зі скріншота' }
       ]
     },
     {
@@ -203,14 +194,7 @@ window.PORTFOLIO = {
       badge: 'Мікроконтролер',
       categories: ['hardware'],
       accent: '#34d399',
-      cover: {
-        type: 'art',
-        icon: 'assets/img/pico/icon.svg',
-        ghost: 'PICO W',
-        g1: '#0f766e',
-        g2: '#1d4ed8',
-        glow: '#2dd4bf'
-      },
+      cover: { type: 'image', src: 'assets/img/pico/01-panel.png', pos: 'top' },
       status: { label: 'Працює в ліцеї', tone: 'live' },
       meta: { platform: 'Raspberry Pi Pico W', status: 'Працює в Обарівському ліцеї', version: 'Pico251026', year: '2026' },
       downloads: [
@@ -226,7 +210,11 @@ window.PORTFOLIO = {
         'Синхронізація розкладу з Firebase'
       ],
       tech: ['MicroPython', 'Raspberry Pi Pico W', 'OLED', 'Firebase'],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/pico/01-panel.png', caption: 'Вебпанель: дзвінки, гучність і повідомлення' },
+        { src: 'assets/img/pico/02-tryvoha.png', caption: 'Повітряна тривога: вибір області' },
+        { src: 'assets/img/pico/03-shablony.png', caption: 'Шаблони розкладу дзвінків' }
+      ]
     },
     {
       id: 'canon',
@@ -235,14 +223,7 @@ window.PORTFOLIO = {
       badge: 'Windows',
       categories: ['windows'],
       accent: '#f87171',
-      cover: {
-        type: 'art',
-        icon: 'assets/img/canon/icon.png',
-        ghost: 'G2410',
-        g1: '#b91c1c',
-        g2: '#0f172a',
-        glow: '#f87171'
-      },
+      cover: { type: 'image', src: 'assets/img/canon/01-dohliad.png', pos: 'top' },
       status: { label: 'Версія 1.0.0', tone: 'done' },
       meta: { platform: 'Windows', status: 'Готовий до роботи', version: '1.0.0', year: '2026' },
       downloads: [
@@ -257,7 +238,9 @@ window.PORTFOLIO = {
         'Український інтерфейс і сповіщення'
       ],
       tech: ['Python', 'Tkinter', 'Windows'],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/canon/01-dohliad.png', caption: 'Головне вікно: чистка дюз, глибока чистка й прокачка' }
+      ]
     },
     {
       id: 'pravmir',
@@ -266,7 +249,7 @@ window.PORTFOLIO = {
       badge: 'Веб',
       categories: ['web'],
       accent: '#eab308',
-      cover: { type: 'image', src: 'assets/img/pravmir/preview.png', pos: 'top' },
+      cover: { type: 'image', src: 'assets/img/pravmir/01-holovna.jpg', pos: 'top' },
       status: { label: 'Живий сайт', tone: 'live' },
       meta: { platform: 'Веб · Simpla CMS', status: 'Живий сайт', version: 'Тема PravMir', year: '2026' },
       downloads: [
@@ -283,7 +266,10 @@ window.PORTFOLIO = {
       ],
       tech: ['PHP', 'Smarty', 'Bootstrap', 'Simpla CMS', 'nginx'],
       gallery: [
-        { src: 'assets/img/pravmir/preview.png', caption: 'Головна сторінка pravmir.com.ua' }
+        { src: 'assets/img/pravmir/01-holovna.jpg', caption: 'Головна сторінка' },
+        { src: 'assets/img/pravmir/02-kataloh.jpg', caption: 'Каталог ікон' },
+        { src: 'assets/img/pravmir/03-tovar.jpg', caption: 'Сторінка товару' },
+        { src: 'assets/img/pravmir/04-mobilna.jpg', caption: 'Мобільна версія' }
       ]
     }
   ]
