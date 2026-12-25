@@ -1,4 +1,5 @@
 var PORTFOLIO_RELEASE = 'https://github.com/konvi28/portfolio/releases/download/v1/';
+var PORTFOLIO_DRIVE = 'https://drive.google.com/drive/folders/';
 
 window.PORTFOLIO = {
   categories: [
@@ -52,7 +53,7 @@ window.PORTFOLIO = {
       status: { label: 'Актуальна версія 3.73', tone: 'active' },
       meta: { platform: 'Windows, Windows Server RDS', status: 'Активна розробка', version: '3.73', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 3.73', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'ClassKombain-Setup-3.73.exe', note: 'Інсталятор · Windows · 27.3 МБ' }
+        { icon: 'download', label: 'Завантажити 3.73', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1SoEjSnJSy0UBO5KrHC1j7vmnIWKrv_Iv', note: 'Інсталятор · Windows · 27.3 МБ' }
       ],
       description: 'Windows-застосунок для вчителя та тихий агент для учнівських станцій. Транслює екран учителя на всі ПК, запускає програми, проводить тести й дуелі, надсилає повідомлення, блокує ігрові сайти та завершує сеанси. Працює на сервері з термінальними станціями vCloudPoint і на звичайних ПК.',
       features: [
@@ -84,7 +85,7 @@ window.PORTFOLIO = {
       status: { label: 'Версія 3.7.5', tone: 'done' },
       meta: { platform: 'Windows (Electron)', status: 'Готовий до роботи', version: '3.7.5', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 3.7.5', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'Materyk-Setup-3.7.5.exe', note: 'Інсталятор · Windows · 113.3 МБ' }
+        { icon: 'download', label: 'Завантажити 3.7.5', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1mS2b_nwnC1UQ2ZUiIoosSTTA_rJawUG3', note: 'Інсталятор · Windows · 113.3 МБ' }
       ],
       description: 'Настільна Electron-програма для навчальних матеріалів: теми за класами, пошук, ZIP-архіви, автоматичний розбір архівів із теки «Вхідні», планування тем із календарного плану, домашнє завдання з розкладу та синхронізація через WebDAV (Koofr). Колега може підключитися по ключу.',
       features: [
@@ -109,7 +110,7 @@ window.PORTFOLIO = {
       status: { label: 'Версія 1.10', tone: 'done' },
       meta: { platform: 'Android-кіоск + Python-сервер', status: 'Працює щодня', version: '1.10', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 1.10', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'PC-Status-1.10.zip', note: 'ZIP · сервер для ПК + APK · 44 КБ' }
+        { icon: 'download', label: 'Завантажити 1.10', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1eSyp3OeHBu-Ks8lia1oZ2J2Hm5uIvfms', note: 'ZIP · сервер для ПК + APK · 44 КБ' }
       ],
       description: 'Дві частини: Python-сервер на ПК збирає CPU, RAM, GPU, диски, мережу, процеси й погоду, а Android-лаунчер перетворює телефон на кіоск-панель, яка вмикається сама після перезавантаження. З телефона можна дивитися MJPEG-трансляцію екрана або окремого вікна ПК і керувати ним дотиками.',
       features: [
@@ -147,7 +148,7 @@ window.PORTFOLIO = {
       status: { label: 'Версія 1.0.14', tone: 'active' },
       meta: { platform: 'Android, Wear OS', status: 'Активна розробка', version: '1.0.14', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 1.0.14', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'HaracterusRun-1.0.14.apk', note: 'APK · Android, Wear OS · 51.0 МБ' }
+        { icon: 'download', label: 'Завантажити 1.0.14', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1b-JrXLNcWBBDc7P354eEduLrwZKaNHF2', note: 'APK · Android, Wear OS · 51.0 МБ' }
       ],
       description: 'Flutter-додаток для бігунів: будує кільцевий маршрут заданої довжини через OpenRouteService у чотирьох режимах: «Початківець», «Магістр», «На характері» та «Прогулянка». Веде GPS-трекінг, озвучує повороти українською, дублює підказки на Wear OS, рахує темп, набір висоти, пульс і калорії.',
       features: [
@@ -179,7 +180,7 @@ window.PORTFOLIO = {
       status: { label: 'Версія 1.4.0', tone: 'done' },
       meta: { platform: 'Windows 10/11 (64-біт)', status: 'Готовий до роботи', version: '1.4.0', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 1.4.0', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'ScreenTextOCR-1.4.0.zip', note: 'ZIP · Windows 10/11 · 29.5 МБ' }
+        { icon: 'download', label: 'Завантажити 1.4.0', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1uEuXfSuoCey85NSoRI2LOtinSOGJAg8l', note: 'ZIP · Windows 10/11 · 29.5 МБ' }
       ],
       description: 'Утиліта для Windows 10/11: натискаєте Ctrl+Alt+S, виділяєте область екрана й отримуєте редагований текст. Працює без інтернету, має два рушії (PaddleOCR PP-OCRv5 і Tesseract), розпізнає українську й англійську та зберігає результат у Word (.docx) або текст.',
       features: [
@@ -213,7 +214,7 @@ window.PORTFOLIO = {
       status: { label: 'Працює в ліцеї', tone: 'live' },
       meta: { platform: 'Raspberry Pi Pico W', status: 'Працює в Обарівському ліцеї', version: 'Pico251026', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити прошивку', short: 'Прошивка', href: PORTFOLIO_RELEASE + 'Pico251026.zip', note: 'ZIP · MicroPython · 44 КБ' }
+        { icon: 'download', label: 'Завантажити прошивку', short: 'Прошивка', href: PORTFOLIO_DRIVE + '1mZBiYODErNmMdr_UOSGeCanvqVHEfnPy', note: 'ZIP · MicroPython · 44 КБ' }
       ],
       description: 'MicroPython-прошивка для Pico W, яка керує справжнім шкільним дзвоником: графік уроків, OLED-дисплей, годинник DS3231, програвач DFPlayer, дзвінки з SIM800L, перевірка повітряної тривоги, власна вебпанель і синхронізація з Firebase.',
       features: [
@@ -245,7 +246,7 @@ window.PORTFOLIO = {
       status: { label: 'Версія 1.0.0', tone: 'done' },
       meta: { platform: 'Windows', status: 'Готовий до роботи', version: '1.0.0', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 1.0.0', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'G2410-Care-1.0.0.exe', note: 'EXE · Windows · 20.5 МБ' }
+        { icon: 'download', label: 'Завантажити 1.0.0', short: 'Завантажити', href: PORTFOLIO_DRIVE + '1y5Y_R0-bSKiQL9mcCy7hTWXWElbhfjbb', note: 'EXE · Windows · 20.5 МБ' }
       ],
       description: 'Утиліта для Windows: знаходить принтер Canon G-серії, показує його стан і виконує чистку дюз, глибоку чистку та прокачку чорнил через офіційний Canon IJ Printer Assistant Tool. Веде журнал операцій і показує результат діагностики.',
       features: [
