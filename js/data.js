@@ -144,10 +144,10 @@ window.PORTFOLIO = {
         g2: '#7c3aed',
         glow: '#60a5fa'
       },
-      status: { label: 'Версія 1.0.12', tone: 'active' },
-      meta: { platform: 'Android, Wear OS', status: 'Активна розробка', version: '1.0.12', year: '2026' },
+      status: { label: 'Версія 1.0.14', tone: 'active' },
+      meta: { platform: 'Android, Wear OS', status: 'Активна розробка', version: '1.0.14', year: '2026' },
       downloads: [
-        { icon: 'download', label: 'Завантажити 1.0.12', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'HaracterusRun-1.0.12.apk', note: 'APK · Android, Wear OS · 53.4 МБ' }
+        { icon: 'download', label: 'Завантажити 1.0.14', short: 'Завантажити', href: PORTFOLIO_RELEASE + 'HaracterusRun-1.0.14.apk', note: 'APK · Android, Wear OS · 51.0 МБ' }
       ],
       description: 'Flutter-додаток для бігунів: будує кільцевий маршрут заданої довжини через OpenRouteService у чотирьох режимах: «Початківець», «Магістр», «На характері» та «Прогулянка». Веде GPS-трекінг, озвучує повороти українською, дублює підказки на Wear OS, рахує темп, набір висоти, пульс і калорії.',
       features: [
