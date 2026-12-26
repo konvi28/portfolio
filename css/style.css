@@ -848,6 +848,11 @@ a {
   padding: 0 0 68px;
 }
 
+.book-list {
+  display: grid;
+  gap: clamp(18px, 2.6vw, 28px);
+}
+
 .book-card {
   display: grid;
   grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
@@ -909,11 +914,7 @@ a {
   font-weight: 600;
 }
 
-.book-info .eyebrow {
-  color: #e2b65c;
-}
-
-.book-info h2 {
+.book-info h3 {
   margin: 10px 0 6px;
   font-size: clamp(1.9rem, 3.6vw, 2.7rem);
   font-weight: 700;
