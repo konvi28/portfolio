@@ -1036,6 +1036,19 @@ a {
   font-weight: 700;
 }
 
+.book-toc-part {
+  margin: 18px 0 0;
+  color: #e2b65c;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.book-toc-part + ol {
+  margin-top: 10px;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
