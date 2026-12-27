@@ -200,17 +200,19 @@ function initReader(root) {
   });
 
   async function load() {
+    const task = pdfjsLib.getDocument({ url });
+    task.onProgress = ({ loaded, total: size }) => {
+      if (!doc && size) setStatus('Завантаження… ' + Math.min(100, Math.round((loaded / size) * 100)) + '%');
+    };
     try {
-      const task = pdfjsLib.getDocument({ url });
-      task.onProgress = ({ loaded, total: size }) => {
-        if (size) setStatus('Завантаження… ' + Math.min(100, Math.round((loaded / size) * 100)) + '%');
-      };
       doc = await task.promise;
     } catch (err) {
+      task.onProgress = null;
       console.error('reader: cannot load pdf', err);
       setStatus('Не вдалося завантажити PDF. Відкрийте файл у новій вкладці або завантажте його на пристрій.', true);
       return;
     }
+    task.onProgress = null;
     total = doc.numPages;
     const totalEl = root.querySelector('[data-total]');
     if (totalEl) totalEl.textContent = String(total);
