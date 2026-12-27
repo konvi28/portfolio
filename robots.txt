@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krasovskyi.is-a.dev/sitemap.xml
