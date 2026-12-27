@@ -28,7 +28,7 @@
   <meta name="twitter:image" content="https://krasovskyi.is-a.dev/assets/img/og.jpg">
   <meta name="twitter:image:alt" content="Олег Красовський — портфоліо розробника: проєкти, що працюють">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/style.css?v=7">
+  <link rel="stylesheet" href="/css/style.css?v=8">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -157,7 +157,10 @@
           <small>портфоліо розробника</small>
         </span>
       </a>
-      <nav class="site-nav" aria-label="Навігація">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Відкрити меню">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Навігація">
         <a href="/#projects">Проєкти</a>
         <a href="/#book">Книги</a>
         <a href="/books/">Усі книги</a>
@@ -268,5 +271,6 @@
       <p class="footer-note">Створено разом із Qoder</p>
     </div>
   </footer>
+  <script src="/js/nav.js?v=1"></script>
 </body>
 </html>
