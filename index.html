@@ -51,7 +51,7 @@
       "url": "https://krasovskyi.is-a.dev/bio.html",
       "image": "https://krasovskyi.is-a.dev/assets/img/bio.jpg",
       "jobTitle": "Вчитель інформатики, розробник програмного забезпечення",
-      "description": "Вчитель інформатики Обарівського ліцею, розробник програмного забезпечення, автор повістей «Дорогу осилить ідучий» і «Під серцем» та збірки «Галліон».",
+      "description": "Вчитель інформатики Обарівського ліцею, розробник програмного забезпечення, автор повістей «Дорогу осилить ідучий» і «Під серцем» та збірок «Галліон» і «1 095 днів».",
       "birthDate": "1994-02-28",
       "birthPlace": {
         "@type": "Place",
@@ -243,7 +243,7 @@
       "@type": "ItemList",
       "@id": "https://krasovskyi.is-a.dev/#books",
       "name": "Книги Олега Красовського",
-      "numberOfItems": 3,
+      "numberOfItems": 4,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
         {
@@ -301,6 +301,26 @@
             "genre": "Поезія та оповідання",
             "datePublished": "2026",
             "image": "https://krasovskyi.is-a.dev/assets/img/book/cover-gallion.jpg",
+            "author": {
+              "@id": "https://krasovskyi.is-a.dev/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Book",
+            "@id": "https://krasovskyi.is-a.dev/books/1095-dniv.html#book",
+            "name": "1 095 днів",
+            "url": "https://krasovskyi.is-a.dev/books/1095-dniv.html",
+            "description": "Збірка віршів, афоризмів, думок і нотаток.",
+            "inLanguage": "uk",
+            "bookFormat": "https://schema.org/EBook",
+            "numberOfPages": 602,
+            "genre": "Вірші, афоризми, думки, нотатки",
+            "datePublished": "2026",
+            "image": "https://krasovskyi.is-a.dev/assets/img/book/cover-1095.jpg",
             "author": {
               "@id": "https://krasovskyi.is-a.dev/#person"
             }
@@ -393,7 +413,7 @@
         </div>
         <div class="book-carousel" id="bookCarousel" role="region" aria-roledescription="карусель" aria-label="Книги Олега Красовського">
           <div class="book-track" data-carousel-track tabindex="-1">
-            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="1 із 3">
+            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="1 із 4">
               <a class="book-slide-cover" href="books/dorohu-osylyty-iduchyi.html" aria-label="Відкрити сторінку книги «Дорогу осилить ідучий»">
                 <img src="assets/img/book/cover.jpg" alt="Обкладинка повісті «Дорогу осилить ідучий»" width="840" height="1192" loading="lazy" decoding="async">
               </a>
@@ -413,7 +433,7 @@
                 </div>
               </div>
             </article>
-            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="2 із 3">
+            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="2 із 4">
               <a class="book-slide-cover" href="books/pid-sertsem.html" aria-label="Відкрити сторінку книги «Під серцем»">
                 <img src="assets/img/book/cover-pid.jpg" alt="Обкладинка повісті «Під серцем»" width="840" height="1192" loading="lazy" decoding="async">
               </a>
@@ -433,7 +453,7 @@
                 </div>
               </div>
             </article>
-            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="3 із 3">
+            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="3 із 4">
               <a class="book-slide-cover" href="books/hallion.html" aria-label="Відкрити сторінку книги «Галліон»">
                 <img src="assets/img/book/cover-gallion.jpg" alt="Обкладинка збірки «Галліон»" width="840" height="1192" loading="lazy" decoding="async">
               </a>
@@ -454,6 +474,29 @@
                 </div>
               </div>
             </article>
+            <article class="book-slide" role="group" aria-roledescription="слайд" aria-label="4 із 4">
+              <a class="book-slide-cover" href="books/1095-dniv.html" aria-label="Відкрити сторінку книги «1 095 днів»">
+                <img src="assets/img/book/cover-1095.jpg" alt="Обкладинка збірки «1 095 днів»" width="840" height="1192" loading="lazy" decoding="async">
+              </a>
+              <div class="book-info">
+                <h3><a href="books/1095-dniv.html">1 095 днів</a></h3>
+                <p class="book-byline">Збірка · Олег Красовський · 2026</p>
+                <p class="book-text">Збірка віршів, афоризмів, думок і нотаток.</p>
+                <ul class="book-facts">
+                  <li>459 віршів</li>
+                  <li>296 афоризмів</li>
+                  <li>191 думка</li>
+                  <li>10 нотаток</li>
+                  <li>602 сторінки A5</li>
+                  <li>PDF · DOCX</li>
+                </ul>
+                <div class="book-dl">
+                  <a class="btn btn-gold" href="books/1095-dniv.html#read">Читати онлайн</a>
+                  <a class="btn btn-ghost" href="https://github.com/konvi28/portfolio/releases/download/v1/1095-dniv.pdf" target="_blank" rel="noopener" aria-label="Завантажити PDF — 1 095 днів"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>PDF</a>
+                  <a class="btn btn-ghost" href="https://github.com/konvi28/portfolio/releases/download/v1/1095-dniv.docx" target="_blank" rel="noopener" aria-label="Завантажити DOCX — 1 095 днів"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOCX</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="book-carousel-nav">
             <button class="carousel-btn" type="button" data-carousel="prev" aria-label="Попередня книга"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
@@ -461,6 +504,7 @@
               <button class="carousel-dot is-active" type="button" data-carousel="0" aria-label="Дорогу осилить ідучий" aria-current="true"></button>
               <button class="carousel-dot" type="button" data-carousel="1" aria-label="Під серцем"></button>
               <button class="carousel-dot" type="button" data-carousel="2" aria-label="Галліон"></button>
+              <button class="carousel-dot" type="button" data-carousel="3" aria-label="1 095 днів"></button>
             </div>
             <button class="carousel-btn" type="button" data-carousel="next" aria-label="Наступна книга"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
           </div>
