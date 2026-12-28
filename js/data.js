@@ -189,14 +189,14 @@ window.PORTFOLIO = {
     },
     {
       id: 'pico',
-      title: 'Pico251026',
+      title: 'Перерва 2.3',
       tagline: 'Прошивка фізичного шкільного дзвоника на Raspberry Pi Pico W',
       badge: 'Мікроконтролер',
       categories: ['hardware'],
       accent: '#34d399',
       cover: { type: 'image', src: 'assets/img/pico/01-panel.png', pos: 'top' },
       status: { label: 'Працює в ліцеї', tone: 'live' },
-      meta: { platform: 'Raspberry Pi Pico W', status: 'Працює в Обарівському ліцеї', version: 'Pico251026', year: '2026' },
+      meta: { platform: 'Raspberry Pi Pico W', status: 'Працює в Обарівському ліцеї', version: '2.3', year: '2026' },
       downloads: [
         { icon: 'download', label: 'Завантажити прошивку', short: 'Прошивка', href: PORTFOLIO_DRIVE + '1mZBiYODErNmMdr_UOSGeCanvqVHEfnPy', note: 'ZIP · MicroPython · 44 КБ' }
       ],
