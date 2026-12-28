@@ -2193,7 +2193,7 @@ a {
 
 .bio-hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 250px);
   gap: clamp(22px, 4vw, 52px);
   align-items: center;
   margin-bottom: 24px;
@@ -2207,7 +2207,7 @@ a {
   position: relative;
   justify-self: end;
   width: 100%;
-  max-width: 290px;
+  max-width: 240px;
   aspect-ratio: 1 / 1;
   margin: 0;
   border: 1px solid rgba(226, 182, 92, 0.35);
@@ -2429,7 +2429,7 @@ a {
 
   .bio-photo {
     justify-self: center;
-    max-width: 230px;
+    max-width: 190px;
   }
 }
 
